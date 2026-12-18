@@ -78,7 +78,7 @@ class Zatca
      */
     public function timestamp(string $value): self
     {
-        $this->timestamp = new Tag(3, date("Y-m-d\TH:i:s\Z", strtotime($value)));
+        $this->timestamp = new Tag(3, gmdate("Y-m-d\TH:i:s\Z", strtotime($value)));
         return $this;
     }
 
